@@ -1063,7 +1063,7 @@
     {
       "day": 11,
       "date": "2026-06-02",
-      "title": "Loch Ness Cruise + Urquhart Castle",
+      "title": "Loch Ness Cruise, Urquhart Castle & Tomatin Distillery",
       "stay_id": "lochness",
       "leg_miles": 30,
       "leg_drive_hours": 1.5,
@@ -1077,8 +1077,7 @@
         "Falls of Foyers Loch Ness",
         "Fort Augustus PH32 4DD",
         "Urquhart Castle Drumnadrochit IV63 6XJ",
-        "Loch Ness Hub Drumnadrochit IV63",
-        "Loch Ness Centre Drumnadrochit",
+        "Tomatin Distillery Tomatin IV13 7YT",
         "Foyers Loch Ness IV2 6XU"
       ],
       "stops": [
@@ -1123,6 +1122,16 @@
           "book_ahead": true
         },
         {
+          "name": "Tomatin Distillery",
+          "type": "distillery",
+          "detail": "40 min from Drumnadrochit — A82 north to Inverness then A9 south to Tomatin. One of Scotland's largest Highland single malt distilleries. Guided tours 1–1.5 hrs. Tag-team — one tours, other walks dogs on the grounds. Book ahead.",
+          "cost": "~£10pp",
+          "url": "https://www.tomatin.com",
+          "maps_query": "Tomatin Distillery Tomatin Inverness-shire IV13 7YT",
+          "book_ahead": true,
+          "dogs_inside": false
+        },
+        {
           "name": "Loch Ness Hub e-bikes (optional)",
           "type": "ebike_optional",
           "detail": "Right by Urquhart. E-bikes from ~35/2hrs. Tag-team: one rides, other walks dogs.",
@@ -1153,6 +1162,7 @@
       ],
       "notes": [
         "Book STANDARD Loch Ness cruise — NOT the RIB. Only standard boat takes dogs.",
+        "Tomatin: book ahead at tomatin.com. 40 min from Urquhart — A82 north, A9 south. Return to Foyers via A9 north → Inverness → B862 south shore.",
         "Loch Ness Experience also worth a visit: lochness.com"
       ],
       "weather_url": "https://www.bbc.co.uk/weather/2650918"
