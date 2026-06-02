@@ -1063,87 +1063,44 @@
     {
       "day": 11,
       "date": "2026-06-02",
-      "title": "Loch Ness Cruise, Urquhart Castle & Tomatin Distillery",
+      "title": "Easy Day — Fort Augustus Golf & Loch Ness",
       "stay_id": "lochness",
-      "leg_miles": 30,
-      "leg_drive_hours": 1.5,
+      "leg_miles": 25,
+      "leg_drive_hours": 1.0,
       "flags": [
-        "highlight",
-        "ebike"
+        "golf"
       ],
-      "total_walk_miles": 3.0,
+      "total_walk_miles": 2.5,
       "map_waypoints": [
         "Foyers Loch Ness IV2 6XU",
-        "Falls of Foyers Loch Ness",
-        "Fort Augustus PH32 4DD",
-        "Urquhart Castle Drumnadrochit IV63 6XJ",
-        "Tomatin Distillery Tomatin IV13 7YT",
+        "Fort Augustus Golf Club PH32 4DS",
+        "Fort Augustus Canal Locks PH32 4DD",
+        "Dores Beach Loch Ness IV2 6TR",
         "Foyers Loch Ness IV2 6XU"
       ],
       "stops": [
         {
-          "name": "Scotmid Co-op — Drumnadrochit",
-          "type": "supplies",
-          "detail": "1 Carriers Croft, West Lewiston, Drumnadrochit IV63 6AG. Mon–Fri 06:30–22:00, Sat–Sun 07:30–22:00. Hot food to go, fresh and frozen. Also a second Scotmid on Balmacaan Road IV63 6UY.",
-          "maps_query": "Scotmid Co-op Drumnadrochit 1 Carriers Croft IV63 6AG"
+          "name": "Fort Augustus Golf Club",
+          "type": "golf",
+          "detail": "9 miles from the cottage along the B862. Small 9-hole club, flat riverside setting, no handicap required. Turn up and play — call ahead to confirm. While David plays, Lesley walks the dogs along the canal towpath right next to the club.",
+          "cost": "~£20",
+          "maps_query": "Fort Augustus Golf Club PH32 4DS"
         },
         {
-          "name": "Falls of Foyers",
+          "name": "Fort Augustus Canal & Locks",
           "type": "walk_dogs",
-          "detail": "5 min from cottage. ~1.5 miles round trip to a 165ft waterfall.",
+          "detail": "Flat towpath along the Caledonian Canal — completely level, perfect for Koda. Walk the 5-lock staircase and along the canal bank. Cafés and benches right on the water. Meet David after golf.",
           "cost": "Free",
-          "walk_miles": 1.5,
-          "maps_query": "Falls of Foyers Loch Ness"
+          "walk_miles": 1.0,
+          "maps_query": "Fort Augustus Canal Locks PH32 4DD"
         },
         {
-          "name": "Cruise Loch Ness — STANDARD cruise only",
-          "type": "cruise_dogs",
-          "detail": "Fort Augustus. 1-hour cruise. Dogs ONLY on standard boat, NOT the RIB. Book online.",
-          "cost": "~20pp, dogs free",
-          "url": "https://cruiselochness.com",
-          "maps_query": "Fort Augustus PH32 4DD",
-          "book_ahead": true,
-          "important": "Standard cruise ONLY — RIB does not allow dogs"
-        },
-        {
-          "name": "Fort Augustus Canal Locks",
+          "name": "Dores Beach (afternoon)",
           "type": "walk_dogs",
-          "detail": "Walk the 5-lock staircase with the dogs.",
-          "walk_miles": 0.5,
-          "maps_query": "Fort Augustus locks"
-        },
-        {
-          "name": "Urquhart Castle",
-          "type": "castle_dogs",
-          "detail": "Pre-book (15% off). Dogs in grounds — not inside visitor centre. Avoid 11:00-14:00 rush.",
-          "cost": "~12.50pp",
-          "url": "https://www.historicenvironment.scot/visit-a-place/places/urquhart-castle/",
-          "maps_query": "Urquhart Castle Drumnadrochit IV63 6XJ",
-          "book_ahead": true
-        },
-        {
-          "name": "Tomatin Distillery",
-          "type": "distillery",
-          "detail": "40 min from Drumnadrochit — A82 north to Inverness then A9 south to Tomatin. One of Scotland's largest Highland single malt distilleries. Guided tours 1–1.5 hrs. Tag-team — one tours, other walks dogs on the grounds. Book ahead.",
-          "cost": "~£10pp",
-          "url": "https://www.tomatin.com",
-          "maps_query": "Tomatin Distillery Tomatin Inverness-shire IV13 7YT",
-          "book_ahead": true,
-          "dogs_inside": false
-        },
-        {
-          "name": "Loch Ness Hub e-bikes (optional)",
-          "type": "ebike_optional",
-          "detail": "Right by Urquhart. E-bikes from ~35/2hrs. Tag-team: one rides, other walks dogs.",
-          "url": "https://www.lochnesstravel.com/e-bikes-hire/",
-          "maps_query": "Loch Ness Hub Drumnadrochit IV63"
-        },
-        {
-          "name": "Bothy Bikes, Drumnadrochit — road & e-bike hire (optional)",
-          "type": "ebike_optional",
-          "detail": "5 min from Urquhart Castle. Road bikes and e-bikes. Drumnadrochit to Invermoriston on General Wade's Military Road (south shore) is quieter and hillier than the A82 — superb road ride with loch views.",
-          "url": "https://www.bothybikes.co.uk",
-          "maps_query": "Bothy Bikes Drumnadrochit IV63"
+          "detail": "Flat pebbly beach right on Loch Ness — 15 miles north on the B862. Dogs off lead on the shore, completely easy walking. Dores Inn next door for a drink with loch views. Stay as long as you like.",
+          "cost": "Free",
+          "walk_miles": 1.0,
+          "maps_query": "Dores Beach Loch Ness IV2 6TR"
         }
       ],
       "eating": [
@@ -1151,21 +1108,34 @@
           "name": "The Boathouse, Fort Augustus",
           "type": "lunch",
           "dog_friendly": true,
-          "maps_query": "Boathouse Fort Augustus"
+          "detail": "Right on the canal. Dog friendly, good food, great setting. Post-golf lunch spot.",
+          "maps_query": "Boathouse Fort Augustus PH32 4DD"
         },
         {
           "name": "Dores Inn",
-          "type": "dinner",
+          "type": "lunch_alternative",
           "dog_friendly": true,
-          "url": "https://www.thedoresinn.co.uk"
+          "detail": "Dog-friendly pub right on Loch Ness shore at Dores Beach. Ideal afternoon stop.",
+          "url": "https://www.thedoresinn.co.uk",
+          "maps_query": "Dores Inn Loch Ness IV2 6TR"
         }
       ],
       "notes": [
-        "Book STANDARD Loch Ness cruise — NOT the RIB. Only standard boat takes dogs.",
-        "Tomatin: book ahead at tomatin.com. 40 min from Urquhart — A82 north, A9 south. Return to Foyers via A9 north → Inverness → B862 south shore.",
-        "Loch Ness Experience also worth a visit: lochness.com"
+        "Relaxed day — minimal driving. Everything within 15 miles of the cottage.",
+        "Golf: call Fort Augustus GC ahead on 01320 366660 — confirm availability and ask about club hire.",
+        "Canal walk is completely flat — ideal for Koda. Towpath runs alongside the golf club.",
+        "Dores Beach is optional afternoon — only go if energy allows. B862 all the way north, very easy drive."
       ],
-      "weather_url": "https://www.bbc.co.uk/weather/2650918"
+      "weather_url": "https://www.bbc.co.uk/weather/2650918",
+      "golf": {
+        "course": "Fort Augustus Golf Club",
+        "holes": 9,
+        "cost_gbp": 20,
+        "hire_included": false,
+        "booking": "Turn up and play — call ahead 01320 366660",
+        "dogs_welcome": false,
+        "dogs_note": "Small friendly club — worth asking on the day if dogs OK on course"
+      }
     },
     {
       "day": 12,
