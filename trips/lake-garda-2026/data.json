@@ -23,7 +23,10 @@
       "outbound": {
         "airline": "British Airways",
         "class": "BA Groups",
-        "passengers": ["Mr David Castledine", "Mrs Lesley Castledine"],
+        "passengers": [
+          "Mr David Castledine",
+          "Mrs Lesley Castledine"
+        ],
         "date": "2026-08-31",
         "from": "London Heathrow Airport (LHR)",
         "depart": "11:50",
@@ -33,7 +36,10 @@
       "inbound": {
         "airline": "British Airways",
         "class": "BA Groups",
-        "passengers": ["Mr David Castledine", "Mrs Lesley Castledine"],
+        "passengers": [
+          "Mr David Castledine",
+          "Mrs Lesley Castledine"
+        ],
         "date": "2026-09-07",
         "from": "Venice Marco Polo Airport (VCE)",
         "depart": "14:20",
@@ -42,7 +48,6 @@
       }
     }
   },
-
   "stays": [
     {
       "id": "lake-garda",
@@ -63,7 +68,6 @@
       }
     }
   ],
-
   "days": [
     {
       "day": 1,
@@ -125,10 +129,46 @@
         }
       ],
       "notes": [
-        "Flight: BA LHR 11:50 → VCE 15:05. BA Groups booking.",
-        "Coach transfer from Venice Marco Polo to Riva del Garda (~1.5 hrs). Tour guide meets at arrivals.",
-        "Long travel day — keep the evening very gentle. Piazza III Novembre aperitivo + nearby dinner is plenty.",
-        "Hotel: Hotel Europa SkyPool & Panorama 4★, Piazza Catena 13, Riva del Garda. hoteleuropariva.it"
+        {
+          "text": "Flight: BA LHR 11:50 → VCE 15:05. BA Groups booking.",
+          "links": [
+            {
+              "text": "BA",
+              "url": "https://www.britishairways.com/en-gb/"
+            }
+          ]
+        },
+        {
+          "text": "Coach transfer from Venice Marco Polo to Riva del Garda (~1.5 hrs). Tour guide meets at arrivals.",
+          "links": [
+            {
+              "text": "Coach transfer from Venice Marco Polo to Riva del Garda",
+              "url": "https://www.google.com/maps/dir/Venice+Marco+Polo+Airport+VCE+Italy/Riva+del+Garda+TN+Italy"
+            }
+          ]
+        },
+        {
+          "text": "Long travel day — keep the evening very gentle. Piazza III Novembre aperitivo + nearby dinner is plenty.",
+          "links": [
+            {
+              "text": "Piazza III Novembre",
+              "maps_query": "Piazza III Novembre Riva del Garda TN Italy"
+            }
+          ]
+        },
+        {
+          "text": "Hotel: Hotel Europa SkyPool & Panorama 4★, Piazza Catena 13, Riva del Garda.",
+          "links": [
+            {
+              "text": "Hotel Europa SkyPool & Panorama",
+              "url": "https://www.hoteleuropariva.it/en/"
+            },
+            {
+              "text": "Piazza Catena 13, Riva del Garda",
+              "maps_query": "Piazza Catena 13, Riva del Garda, TN, Italy"
+            }
+          ]
+        }
       ]
     },
     {
@@ -139,7 +179,9 @@
       "leg_miles": 80,
       "leg_drive_hours": 2.0,
       "total_walk_miles": 3.5,
-      "flags": ["highlight"],
+      "flags": [
+        "highlight"
+      ],
       "weather_url": "https://www.accuweather.com/en/it/sirmione/209073/weather-forecast/209073",
       "map_waypoints": [
         "Riva del Garda TN Italy",
@@ -201,7 +243,15 @@
         }
       ],
       "notes": [
-        "Sirmione is very busy in August/September — the coach will arrive early to beat the worst crowds.",
+        {
+          "text": "Sirmione is very busy in August/September — the coach will arrive early to beat the worst crowds.",
+          "links": [
+            {
+              "text": "Sirmione",
+              "maps_query": "Sirmione BS Italy"
+            }
+          ]
+        },
         "Long coach day south and back — comfortable shoes, light bag."
       ]
     },
@@ -213,7 +263,9 @@
       "leg_miles": 40,
       "leg_drive_hours": 1.0,
       "total_walk_miles": 3.5,
-      "flags": ["highlight"],
+      "flags": [
+        "highlight"
+      ],
       "weather_url": "https://www.accuweather.com/en/it/malcesine/213498/weather-forecast/213498",
       "map_waypoints": [
         "Riva del Garda TN Italy",
@@ -276,7 +328,15 @@
         }
       ],
       "notes": [
-        "Book Monte Baldo cable car in advance — extremely busy in September, sells out early.",
+        {
+          "text": "Book Monte Baldo cable car in advance — extremely busy in September, sells out early.",
+          "links": [
+            {
+              "text": "Monte Baldo cable car",
+              "url": "https://www.funiviedelbaldo.it"
+            }
+          ]
+        },
         "The cable car rotates slowly during ascent — move around the cabin for 360° views.",
         "Warm layer for the top — it can be 10°C cooler at 1,760m even in September."
       ]
@@ -360,8 +420,32 @@
       ],
       "notes": [
         "No coach today — entirely self-directed. Free day for David & Lesley.",
-        "Suggested day: morning road bike ride Riva → Torbole → return (08:30–11:30, ~30km) → lunch Torbole or Riva → afternoon Bastione walk or Cascata del Varone or Arco → evening dinner.",
-        "Book CCT Bike Rental at least 2 days ahead online — road bikes and e-bikes both available. Arco pickup is 3km from hotel (€8 taxi).",
+        {
+          "text": "Suggested day: morning road bike ride Riva → Torbole → return (08:30–11:30, ~30km) → lunch Torbole or Riva → afternoon Bastione walk or Cascata del Varone or Arco → evening dinner.",
+          "links": [
+            {
+              "text": "Bastione",
+              "url": "https://bastione.eu/"
+            },
+            {
+              "text": "Cascata del Varone",
+              "url": "https://www.cascata-varone.com/en/"
+            },
+            {
+              "text": "Arco",
+              "maps_query": "Arco castello TN Italy"
+            }
+          ]
+        },
+        {
+          "text": "Book CCT Bike Rental at least 2 days ahead online — road bikes and e-bikes both available. Arco pickup is 3km from hotel (€8 taxi).",
+          "links": [
+            {
+              "text": "CCT Bike Rental",
+              "url": "https://www.cctbikerental.com/rentals/garda-bike-rentals/"
+            }
+          ]
+        },
         "Riva → Torbole lake path is flat, signposted and car-free for most of the route. Ideal for a fast 2–3 hour road bike ride.",
         "Total walking for full day (ride + afternoon activity): ~7,000-9,000 steps — well within 10,000 limit."
       ]
@@ -429,7 +513,15 @@
       ],
       "notes": [
         "West shore road (Gardesana Occidentale SS45bis) is narrow and dramatic — the coach journey itself is a highlight.",
-        "Limone is genuinely clinging to the cliff — it feels completely different from the east shore."
+        {
+          "text": "Limone is genuinely clinging to the cliff — it feels completely different from the east shore.",
+          "links": [
+            {
+              "text": "Limone",
+              "maps_query": "Limone sul Garda BS Italy"
+            }
+          ]
+        }
       ]
     },
     {
@@ -502,7 +594,15 @@
         }
       ],
       "notes": [
-        "Cantina Zeni in Bardolino welcomes walk-ins for tasting — no booking needed, but confirm opening hours.",
+        {
+          "text": "Cantina Zeni in Bardolino welcomes walk-ins for tasting — no booking needed, but confirm opening hours.",
+          "links": [
+            {
+              "text": "Cantina Zeni",
+              "url": "https://www.zeni.it/en/"
+            }
+          ]
+        },
         "Lake swim day in September is excellent — the lake is at its warmest after a full summer."
       ]
     },
@@ -514,7 +614,9 @@
       "leg_miles": 70,
       "leg_drive_hours": 2.0,
       "total_walk_miles": 4.5,
-      "flags": ["highlight"],
+      "flags": [
+        "highlight"
+      ],
       "weather_url": "https://www.accuweather.com/en/it/verona/214068/weather-forecast/214068",
       "map_waypoints": [
         "Riva del Garda TN Italy",
@@ -572,8 +674,24 @@
       ],
       "notes": [
         "Last full day — pack bags in the evening ready for early departure tomorrow.",
-        "For the best last-night dinner: eat in Verona (confirm coach return time with guide), then head back to Riva for the final night.",
-        "Ristorante Arche is one of the great restaurants of northern Italy — if you book one special dinner on the whole trip, this is the one."
+        {
+          "text": "For the best last-night dinner: eat in Verona (confirm coach return time with guide), then head back to Riva for the final night.",
+          "links": [
+            {
+              "text": "Verona",
+              "maps_query": "Verona city centre Piazza Bra VR Italy"
+            }
+          ]
+        },
+        {
+          "text": "Ristorante Arche is one of the great restaurants of northern Italy — if you book one special dinner on the whole trip, this is the one.",
+          "links": [
+            {
+              "text": "Ristorante Arche",
+              "url": "https://ristorantearche.it/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -600,13 +718,20 @@
       ],
       "eating": [],
       "notes": [
-        "Flight: BA VCE 14:20 → LHR 15:45. BA Groups booking.",
+        {
+          "text": "Flight: BA VCE 14:20 → LHR 15:45. BA Groups booking.",
+          "links": [
+            {
+              "text": "BA",
+              "url": "https://www.britishairways.com/en-gb/"
+            }
+          ]
+        },
         "Coach departs hotel in the morning — confirm exact time with tour guide on Day 7 evening.",
         "Check out of hotel morning of 7 Sep. Leave room key with reception before boarding."
       ]
     }
   ],
-
   "bookings_required": [
     {
       "item": "Flights — LHR ↔ VCE (British Airways Groups)",
@@ -667,7 +792,6 @@
       "notes": "Day 4 free day. 3km from hotel (€8 taxi). ~€7pp entry. No advance booking needed."
     }
   ],
-
   "emergency_contacts": {
     "emergency": "112",
     "hospitals": [

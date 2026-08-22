@@ -21,6 +21,23 @@ def maps_dir(waypoints):
 def maps_search(query):
     return f'https://www.google.com/maps/search/?api=1&query={query.replace(" ", "+")}'
 
+def linkify_alert(text, links):
+    """Wrap named substrings of a Tips note in links.
+
+    Each entry in `links` is {"text": <substring of `text`>, "url": ...} or
+    {"text": <substring>, "maps_query": ...}. The first matching occurrence
+    of each substring (after HTML-escaping) is wrapped in an anchor.
+    """
+    body = h(text)
+    for link in links or []:
+        href = link.get('url') or (maps_search(link['maps_query']) if link.get('maps_query') else None)
+        if not href:
+            continue
+        target = h(link['text'])
+        anchor = f'<a href="{h(href)}" target="_blank">{target}</a>'
+        body = body.replace(target, anchor, 1)
+    return body
+
 STOP_DOT = {
     'fuel': 'fuel', 'lunch_fuel': 'fuel', 'supplies': 'fuel',
     'tidal_warning': 'warn',
@@ -597,6 +614,11 @@ CSS = """
     border-left-color: var(--green);
     color: #1a4a2e;
   }
+  .info-alert a {
+    color: inherit;
+    text-decoration: underline;
+    font-weight: 600;
+  }
 
   /* ── Ballot reminder ──────────────────────────────────────── */
   .ballot-card {
@@ -889,7 +911,7 @@ def build_notes_card(day):
     notes = day.get('notes', [])
     if not notes:
         return ''
-    items = '\n'.join(f'    <div class="notes-item">{h(n)}</div>' for n in notes)
+    items = '\n'.join(f'    <div class="notes-item">{h(n.get("text", "") if isinstance(n, dict) else n)}</div>' for n in notes)
     return f"""  <div class="notes-card">
     <div class="notes-title">📌 Notes</div>
 {items}
@@ -984,10 +1006,16 @@ def build_info_panel(day, idx, stay=None, dogs=None):
     if notes:
         alerts = []
         for n in notes:
-            nl = n.lower()
+            if isinstance(n, dict):
+                text = n.get('text', '')
+                links = n.get('links', [])
+            else:
+                text = n
+                links = []
+            nl = text.lower()
             is_green = any(x in nl for x in ['plug in', 'charge', '🔌', 'free', 'good', 'enjoy', 'lothian', 'bus', 'stock', 'book', 'call'])
             cls = 'info-alert green' if is_green else 'info-alert'
-            alerts.append(f'<div class="{cls}">{h(n)}</div>')
+            alerts.append(f'<div class="{cls}">{linkify_alert(text, links)}</div>')
         sections.append(f'<div class="info-section"><div class="info-section-title">📌 Tips</div>{"".join(alerts)}</div>')
 
     # ── Road bike section ─────────────────────────────────────
