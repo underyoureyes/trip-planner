@@ -1,5 +1,13 @@
 # Trip Planner — Claude Code Project
 
+## ⚠️ There is a second, unrelated repo with a near-identical name
+
+`underyoureyes/trip-planner-app` is a **separate** Next.js + Supabase web app, deployed to **https://trip-planner-app-flax.vercel.app/**. It covers the same real-world trips (Scotland 2026, Lake Garda 2026) but is a completely different codebase — its own git history, its own data model, its own deploy pipeline. It is the app the user actually opens day-to-day on their phone; this repo's GitHub Pages site is a separate, secondary output.
+
+**Before touching content ("the links don't work", "this stop is wrong", etc.) confirm which app the user means** — check the URL if they give one. A fix here (`data.json`, `build_html.py`, `deploy.sh`) has zero effect on `trip-planner-app`, even though both describe the same trip, and vice versa. Conflating them cost a multi-hour session once already.
+
+---
+
 ## What this project does
 
 Generates per-trip output files from a per-trip JSON data source:
